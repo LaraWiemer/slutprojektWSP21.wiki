@@ -1,0 +1,13 @@
+2021-02-05
+Idag har jag skapat databasen. När jag gjorde detta insåg jag att mitt ER-diagram inte var helt optimalt, till exempel hade jag en relationstabell mellan users och groups men eftersom en user bara kan ha en grupp så behövs ingen relationstabell (tror jag). Sedan gjorde jag också mappstrukturen samt formuläret för när man ska göra en annons. Mitt problem är bara att jag inte vet hur jag ska göra för att användaren ska kunna välja en bild som sedan visas på hemsidan. Min tanke var att göra det via url till bilden men kom på att jag inte kommer ha bilden i mina mappar så jag kanske kan göra det via en bild som finns på google images men jag vet inte hur man gör i så fall och det är också kanske inte helt optimalt. Kommer behöva fråga om detta nästa lektion.
+
+
+
+
+
+
+
+
+
+
+
