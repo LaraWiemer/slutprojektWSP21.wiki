@@ -6,6 +6,9 @@ Idag har jag skapat databasen. När jag gjorde detta insåg jag att mitt ER-diag
 Idag har jag gjort så att man kan lägga till annonser med hjälp av en helper function i den nya filen model.rb, jag har alltså lagt till CREATE funktionen av CRUD-modellen. Det som har varit svårt är att förstå hur jag ska länka funktionen i routen, speciellt när den ligger i ett annat dokument, detta fick jag dock hjälp med. Nästa gång ska jag göra så att man kan se de annonser som finns på en sida samt om jag hinner kommer jag göra så att man kan uppdatera en annons, jag tror dock att det är bättre att göra detta när jag har skapat användare eftersom jag annars måste gå tillbaka och ändra allt sen.
 
 
+2021-02-12
+Idag har jag inte hunnit göra jättemycket då mitt fokus legat på att göra så att användaren kan ladda upp en bild på sidan, detta har dock inte lösts än. Nästa gång ska jag fixa detta och sedan displaya alla annonser på en sida och kanske hinner jag göra någon av update eller delete funktionerna.
+
 
 
 
