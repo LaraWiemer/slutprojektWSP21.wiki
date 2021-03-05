@@ -9,7 +9,8 @@ Idag har jag gjort så att man kan lägga till annonser med hjälp av en helper 
 2021-02-12
 Idag har jag inte hunnit göra jättemycket då mitt fokus legat på att göra så att användaren kan ladda upp en bild på sidan, detta har dock inte lösts än. Nästa gång ska jag fixa detta och sedan displaya alla annonser på en sida och kanske hinner jag göra någon av update eller delete funktionerna.
 
-
+2021-03-05
+Idag har jag äntligen fixat problemet och nu kan man skapa en annons. Nästa steg är att göra så att alla annonser visas på hemsidan och sedan tror jag att jag måste göra inlogg, för att det inte ska bli så mycket kod att anpassa.
 
 
 
