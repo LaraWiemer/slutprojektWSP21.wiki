@@ -12,6 +12,8 @@ Idag har jag inte hunnit göra jättemycket då mitt fokus legat på att göra s
 2021-03-05
 Idag har jag äntligen fixat problemet och nu kan man skapa en annons. Nästa steg är att göra så att alla annonser visas på hemsidan och sedan tror jag att jag måste göra inlogg, för att det inte ska bli så mycket kod att anpassa.
 
+2021-03-12
+Idag har jag dels gjort en index-sida (startsidan) där man kan se alla annonser, här måste jag dock ändra så det blir bra med css. Jag har även implementerat både logga in och skapa användare funktionerna med enkel felhantering där man skickas till en ny sida där den berättar felet varpå man kan klicka "försök igen" och komma tillbaka till den sidan man var på. Nästa gång ska jag ändra CREATE-delen av CRUD så att även user_id läggs till så att man kan se vem som skapade annonsen och kontakta den personen. Efter detta ska jag fortsätta på CRUD.
 
 
 
