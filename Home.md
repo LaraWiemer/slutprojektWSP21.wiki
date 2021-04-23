@@ -15,8 +15,8 @@ Idag har jag äntligen fixat problemet och nu kan man skapa en annons. Nästa st
 2021-03-12
 Idag har jag dels gjort en index-sida (startsidan) där man kan se alla annonser, här måste jag dock ändra så det blir bra med css. Jag har även implementerat både logga in och skapa användare funktionerna med enkel felhantering där man skickas till en ny sida där den berättar felet varpå man kan klicka "försök igen" och komma tillbaka till den sidan man var på. Nästa gång ska jag ändra CREATE-delen av CRUD så att även user_id läggs till så att man kan se vem som skapade annonsen och kontakta den personen. Efter detta ska jag fortsätta på CRUD.
 
-
-
+2021-04-23
+Idag har jag äntligen fixat mina bilder, detta har jag gjort genom att använda tillägget fileutils och kopiera in filen på projektmappen. Filnamnet är random och skapas innan filen kopieras in genom tillägget securerandom. Dessutom har jag gjort css på förstasidan och nu kan jag äntligen gå vidare.
 
 
 
