@@ -18,5 +18,6 @@ Idag har jag dels gjort en index-sida (startsidan) där man kan se alla annonser
 2021-04-23
 Idag har jag äntligen fixat mina bilder, detta har jag gjort genom att använda tillägget fileutils och kopiera in filen på projektmappen. Filnamnet är random och skapas innan filen kopieras in genom tillägget securerandom. Dessutom har jag gjort css på förstasidan och nu kan jag äntligen gå vidare.
 
-
+2021-04-24
+Idag har jag gjort Update och Delete funktionerna så nu har jag alltså hela CRUD på annonserna. Dessutom har jag jobbat en del med CSS så att sidan blir översiktlig. Jag har även gjort en profil-sida där man kan se sina egna annonser och ändra eller ta bort dom. Det som var jobbigt idag är att jag upptäckte att login inte funkade som det skulle då user_id inte lagrades i Sessions, detta var då jag hade en funktion för mycket, när jag tog bort denna funkade det. Det jag ska göra härnäst är att göra topics, så att jag får in en många till många relation och sedan ska jag implementera groups för users, så att admins ska kunna ta bort de users som inte följer användarpolicyn.
 
